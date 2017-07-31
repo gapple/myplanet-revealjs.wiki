@@ -6,12 +6,21 @@
 
 ## Pick your pattern ##
 
-The template uses "Orange River" as the default pattern, but you can change it by updating the `pattern` class to any of the variants:
+The template html uses "Orange River", but you can change it by updating the `pattern` class to any of the variants:
  - `molecules`
  - `night-sky`
  - `orange-river`
  - `playground`
  - `stream`
+
+## Colorizing ##
+
+Colour palettes can be applied to individual slides with `color` class variants:
+ - `dark`
+ - `ice`
+ - `light` (default)
+ - `midnight`
+ - `radiant`
 
 # Contributing #
 
